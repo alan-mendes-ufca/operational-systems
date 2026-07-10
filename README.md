@@ -295,20 +295,20 @@ endereco fisico = moldura * tamanho da pagina + deslocamento
   recentemente.
 - NRU usa combinacoes dos bits R e M.
 
-**Tabela para simular substituicao de paginas**
-
-| Referencia | Moldura 1 | Moldura 2 | Moldura 3 | Falta? | Pagina removida |
-| --- | --- | --- | --- | --- | --- |
-| | | | | | |
-| | | | | | |
-| | | | | | |
-
 **Perguntas de treino**
 
 1. O que e uma pagina virtual?
+> Uma páguina virtual consiste um uma unidade resultande da divisão do espeço de enderelamento de um processo.
+
 2. O que e uma moldura fisica?
+> Uma moldura física é a correspondência direta de uma páguina virutal em uma posição física na RAM.
+
 3. O que a tabela de paginas armazena?
+> A tabela de páginas consiste em uma estrutura de dados que guarda a correspondência entre páginas virtuais e páginas físicas. 
+
 4. Por que uma pagina pode ser colocada em qualquer moldura livre?
+> Por que a tabela de páginas armazena a correspondência entre páginas virtuais e molduras físicas. Assim, o processo apresenta dois estados diferentes em diferentes níveis de abstração: contínuo na memória virtual e fragmentado na memória física.
+
 5. Como calcular pagina e deslocamento?
 6. Que parte do endereco permanece inalterada na traducao?
 7. O que acontece quando a pagina esta ausente, mas e valida?
